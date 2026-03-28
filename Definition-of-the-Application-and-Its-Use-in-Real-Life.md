@@ -6,4 +6,6 @@ A phylogenetic tree is a theory about the evolution between different species. F
 
 Thus, the application allows us to select different evolutionary theories, group them together, and obtain a coherent scenario of evolution. Indeed, grouping into several clusters is necessary because scientists often need multiple datasets to establish general patterns when studying the evolution of species, such as viruses, pathogens, humans, animals, and others.
 
-To see the detailed steps of the application, consult the [workflow](workflow.md)
+To see the detailed steps of the application, consult the [workflow][def]
+
+[def]: workflow.md
