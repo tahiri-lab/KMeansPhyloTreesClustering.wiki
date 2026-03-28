@@ -136,4 +136,4 @@ This workflow allows researchers to:
 
 
 
-to see a diagram, of the workflow consult [diagram](diagram.md)
+to see a diagram, of the workflow consult [diagram](Worflow diagram)
