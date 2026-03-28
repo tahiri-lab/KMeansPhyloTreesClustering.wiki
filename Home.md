@@ -99,57 +99,7 @@ Kmax ≤ N - 1
 
 ---
 
-#  Algorithm Explanation
 
-## K-means for phylogenetic trees
-
-KMPTC adapts the K-means algorithm to phylogenetic trees.
-
-K-means is an algorithm that groups similar data into K clusters by minimizing the distance between elements and their cluster center.
-
----
-
-##  Robinson-Foulds (RF) Distance
-
-The algorithm uses the **Robinson-Foulds (RF) distance**:
-
-- Measures topological difference between trees
-- Higher distance = more different trees
-
-RF distance measures:
-
-- How different two phylogenetic trees are
-- It does NOT look at:
-  - Branch lengths
-  - Positions in space
-- It looks only at tree structure (topology)
-
----
-
-##  Splits (important concept)
-
-Each tree can be seen as a set of **splits (partitions)**.
-
-A split = how the tree divides species into two groups.
-
----
-
-##  RF Formula (simple)
-
-```
-RF = (splits in T1 not in T2) + (splits in T2 not in T1)
-```
-
----
-
-##  Clustering Process
-
-1. Choose K clusters  
-2. Assign trees to closest cluster (using RF distance)  
-3. Recompute cluster centers  
-4. Repeat until convergence  
-
----
 
 ##  Choosing the best K
 
