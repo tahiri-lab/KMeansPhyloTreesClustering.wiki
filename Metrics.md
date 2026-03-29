@@ -5,6 +5,7 @@ This section presents the main metrics used in the project, including their math
 ---
 
 [Robinson-Foulds (RF) Distance Metric](metric-robinson-foulds-distance)
+
  [K-means Clustering Metric](metric-k-means)
 
 ---
