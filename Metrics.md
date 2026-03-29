@@ -9,3 +9,10 @@ This section presents the main metrics used in the project, including their math
  [K-means Clustering Metric](metric-k-means)
 
 ---
+## 🎯 Summary
+
+- RF distance → measures structural difference  
+- K-means → groups trees based on RF  
+- Result → clusters representing evolutionary patterns  
+
+---
