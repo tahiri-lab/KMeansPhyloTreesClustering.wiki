@@ -1,0 +1,7 @@
+- [3.2 Technical aspects](Technical-aspects)
+- [3.3 Robinson Foulds (RF) Distance](Robinson-Foulds-(RF)-Distance)
+- [3.4 K means Clustering](K-means-Clustering)
+- [3.5 Cluster Validity Indices](Cluster-Validity-Indices)
+- [3.6 Metrics](Metrics)
+- [3.7  Meyrics K-means](metric-k-means)
+- [3.8 Metrics Robinson-Foulds](metric-robinson-foulds-distance)
