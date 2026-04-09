@@ -1,8 +1,22 @@
+
+```markdown
 ```mermaid
 flowchart LR
-    A[Input Trees<br>(Newick file)] --> B[Compute Distances<br>Robinson-Foulds]
-    B --> C[K-means Clustering]
-    C --> D[Cluster Validation<br>CH / BH indices]
-    D --> E[Select Optimal K]
-    E --> F[Build Supertrees]
-    F --> G[Output Results<br>stat.csv / output.txt]
+    subgraph Input
+        A[Phylogenetic Trees<br>(Newick)]
+    end
+
+    subgraph Processing
+        B[RF Distance Computation]
+        C[K-means Clustering]
+    end
+
+    subgraph Validation
+        D[CH / BH Evaluation]
+        E[Optimal K Selection]
+    end
+
+    subgraph Output
+        F[Supertree Construction]
+        G[Results Export]
+    end
