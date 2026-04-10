@@ -21,5 +21,5 @@
 - [3.7  Meyrics K-means](metric-k-means)
 - [3.8 Metrics Robinson-Foulds](metric-robinson-foulds-distance)
 ## 4. Limitations and suggestions 
-- [4. Limitations and suggestions](Limitations-and-suggestions)
+- [1. Limitations and suggestions](Limitations-and-suggestions)
 
