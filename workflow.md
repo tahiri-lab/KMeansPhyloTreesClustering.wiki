@@ -1,4 +1,6 @@
 # 🔄 Application Workflow
+<img width="1212" height="764" alt="image" src="https://github.com/user-attachments/assets/c08f06d3-1a22-437d-8741-7061adfee7e8" />
+
 
 The steps of the application are as follows:
 
