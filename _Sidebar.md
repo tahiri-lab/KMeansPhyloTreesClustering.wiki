@@ -4,9 +4,8 @@
 - [1.1 Overview](Overview)
 - [1.2 Definition of the Application and Its Use in Real Life](Definition-of-the-Application-and-Its-Use-in-Real-Life)
 - [1.3 Workflow](workflow)
-- [1.4 Workflow diagram](Workflow-diagram)
-- [1.5 Study Case](Study-Case)
-- [1.6 References](References)
+- [1.4 Study Case](Study-Case)
+- [1.5 References](References)
 
 ## 2. Quick Start Guide
 - [2.1 Overview](Quick-Start-Overview)
