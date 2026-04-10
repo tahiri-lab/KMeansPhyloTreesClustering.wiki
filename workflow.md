@@ -1,7 +1,8 @@
 # 🔄 Application Workflow
 
 
-![coop](https://github.com/user-attachments/assets/c95994c1-2dcf-491d-b6d0-84a7f57bd1ec)
+
+![boop drawio](https://github.com/user-attachments/assets/2a64930d-4ce2-4187-829c-b012300a0b96)
 
 
 The steps of the application are as follows:
