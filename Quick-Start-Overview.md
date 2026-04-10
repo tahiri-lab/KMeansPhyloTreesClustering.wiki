@@ -1,2 +1,2 @@
 
-(2) - [ Quick Start](Quick-Start)
+2) [ Quick Start](Quick-Start)
