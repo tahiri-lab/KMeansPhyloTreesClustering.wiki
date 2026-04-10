@@ -1,5 +1,6 @@
 # 🔄 Application Workflow
-<img width="100" height="100" alt="image" src="https://github.com/user-attachments/assets/c08f06d3-1a22-437d-8741-7061adfee7e8" />
+
+<img width="925" height="669" alt="Diagramme sans nom drawio" src="https://github.com/user-attachments/assets/4695e57a-5694-4e32-bf00-583fd166bae0" />
 
 
 The steps of the application are as follows:
